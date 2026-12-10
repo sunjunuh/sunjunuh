@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coding | sunjunuh.zip</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- header (logo + nav) on every page -->
+    <header class="site-header">
+        <a class="logo" href="index.html">sunjunuh.zip</a>
+        <nav>
+            <a href="graphic-design.html">Graphic Design</a>
+            <a href="artworks.html">Artworks</a>
+            <a href="coding.html" class="active">Coding</a>
+            <a href="comms-lab.html">Comms Lab</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-intro">
+            <h1>CODING</h1>
+            <p>Interactive sketches made with p5.js. Pull out a folder to play!</p>
+        </section>
+
+        <!--THE DRAWER  -->
+        <!-- --x = where the tab sits, --c = folder colour (white if none) -->
+        <section class="drawer-section">
+            <div class="drawer">
+
+                <div class="folders">
+
+                    <div class="folder" style="--x: 6%">
+                        <span class="tab">oops <small>2025</small></span>
+                    </div>
+
+                    <div class="folder" style="--x: 58%; --c: #F7D6DF">
+                        <span class="tab">notes <small>txt</small></span>
+                    </div>
+
+                    <!-- REAL: affirm -->
+                    <button class="folder card" style="--x: 30%; --c: #D2F34C"
+                            data-title="Click to affirm!!!!!" data-bio="just a funny little Intro to IM text project"
+                            data-sketch="https://editor.p5js.org/sanvetica/full/E2o2DJ8cD">
+                        <span class="tab">Click to affirm!!!!! <small>p5.js</small></span>
+                    </button>
+
+                    <div class="folder" style="--x: 64%">
+                        <span class="tab">archive <small>files</small></span>
+                    </div>
+
+                    <div class="folder" style="--x: 12%">
+                        <span class="tab">drafts <small>old</small></span>
+                    </div>
+
+                    <!-- REAL: doodleme -->
+                    <button class="folder card" style="--x: 44%; --c: #F2B8C6"
+                            data-title="doodleme" data-bio="IM midterm, dress-up game (with computer vision)"
+                            data-sketch="https://editor.p5js.org/sanvetica/full/0nkZFNiZi">
+                        <span class="tab">doodleme <small>p5.js</small></span>
+                    </button>
+
+                    <div class="folder" style="--x: 20%">
+                        <span class="tab">intro to IM <small>spring 25</small></span>
+                    </div>
+
+                    <div class="folder" style="--x: 60%; --c: #F7D6DF">
+                        <span class="tab">2024 <small>p5</small></span>
+                    </div>
+
+                    <!-- REAL: sketch 3 -->
+                    <button class="folder card" style="--x: 8%; --c: #D2F34C"
+                            data-title="game_final_FINAL_v2" data-bio="IM final, a silly videogame about university (and the less glamorous side)"
+                            data-sketch="https://editor.p5js.org/sanvetica/full/ridtBmgFR"
+                            data-ratio="1280 / 720" data-w="1280" data-h="720" data-wide>
+                        <span class="tab">game_final_FINAL_v2 <small>p5.js</small></span>
+                    </button>
+
+                    <div class="folder" style="--x: 48%">
+                        <span class="tab">misc <small>wip</small></span>
+                    </div>
+
+                </div>
+
+                <!-- front of the drawer with the handle -->
+                <div class="drawer-front">
+                    <span class="handle"></span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- popup: plays the sketch live -->
+        <dialog id="lightbox">
+            <button id="lb-close">&times;</button>
+            <div class="sketch-wrap">
+                <iframe id="lb-sketch" src="" title="p5.js sketch" allow="camera; microphone"></iframe>
+            </div>
+            <h2 id="lb-title"></h2>
+            <p id="lb-bio"></p>
+        </dialog>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>this website is forever ongoing | last edit 13/12/2026</p>
+        <p class="socials">
+            <a href="https://www.instagram.com/sunjunuh/" target="_blank">instagram</a> |
+            <a href="https://www.linkedin.com/in/sanjana-satendra-kumar-016b39321/" target="_blank">linkedin</a> |
+            <a href="mailto:sks9517@nyu.edu">email</a>
+        </p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
