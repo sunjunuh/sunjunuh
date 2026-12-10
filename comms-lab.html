@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comms Lab | sunjunuh.zip</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">    
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+    <!-- header (logo + nav) on every page  -->
+    <header class="site-header">
+        <a class="logo" href = "index.html">sunjunuh.zip</a>
+        <nav>
+            <a href="graphic-design.html">Graphic Design</a>
+            <a href="artworks.html">Artworks</a>
+            <a href="coding.html">Coding</a>
+            <a href="comms-lab.html" class="active">Comms Lab</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- comms lab: a laptop showing my desktop -->
+        <section class="cl-section">
+            <h1>( Communications Lab Fall 2026 )</h1>
+
+            <div class="laptop-frame">
+                <!-- the screen = my desktop (wallpaper goes here) -->
+                <div class="laptop-screen">
+
+                    <!-- top menu bar, like a real Mac -->
+                    <div class="menu-bar">
+                        <span>sunjunuh.zip</span>
+                        <span>file  edit  view</span>
+                    </div>
+
+                    <!-- the app window -->
+                    <div class="cl-window">
+
+                        <!-- title bar: 3 dots + window name -->
+                        <div class="window-bar">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <span class="window-title">comms_lab_work</span>
+                        </div>
+
+                        <div class="cl-body">
+                            <div class="cl-thumbs">
+                                <button class="cl-thumb active" data-index="0">
+                                    <img src="images/comms-lab/project1.png" alt="What (Not) To Do With a Dead Body">
+                                </button>
+                                <button class="cl-thumb" data-index="1">
+                                    <img src="images/comms-lab/project2.png" alt="NYUAD Experiences">
+                                </button>
+                                <button class="cl-thumb" data-index="2">
+                                    <img src="images/comms-lab/project3.png" alt="Murder Mystery">
+                                </button>
+                                <button class="cl-thumb" data-index="3">
+                                    <img src="images/comms-lab/project4.png" alt="Same Day, Two Screens">
+                                </button>
+                            </div>
+
+                            <!-- right side: preview on top, info underneath -->
+                            <div class="cl-main">
+                                <div class="cl-preview slides" id="cl-preview">
+                                    <button class="arrow prev" id="cl-prev">&lsaquo;</button>
+                                    <button class="arrow next" id="cl-next">&rsaquo;</button>
+                                </div>
+
+                                <div class="cl-info">
+                                    <div>
+                                        <h2 id="cl-title">Project title</h2>
+                                        <p id="cl-text">A few sentences about the project.</p>
+                                    </div>
+                                    <a id="cl-link" href="#" target="_blank">visit the project ↗</a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <img class="keyboard" src="images/keyboard.png" alt="">
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>this website is forever ongoing | last edit 13/12/2026</p>
+        <p class="socials">
+            <a href="https://www.instagram.com/sunjunuh/" target="_blank">instagram</a> |
+            <a href="https://www.linkedin.com/in/sanjana-satendra-kumar-016b39321/" target="_blank">linkedin</a> |
+            <a href="mailto:sks9517@nyu.edu">email</a>
+        </p>
+    </footer>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>
